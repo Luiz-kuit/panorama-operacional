@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.build/
+tmp/
+.venv/
+bot.pid
+bot-output.log
+bot-error.log
+output/

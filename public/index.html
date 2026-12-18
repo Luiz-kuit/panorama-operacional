@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c36">
+  <title>Panorama Operacional | Protótipo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Panorama Operacional, início"><span class="brand-mark">P</span><span>Panorama Operacional <small>VISÃO EXECUTIVA</small></span></a>
+    <div class="top-meta"><span class="demo-tag"><i></i> Ambiente demonstrativo</span><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro"><span aria-hidden="true">☾</span></button><button class="avatar" aria-label="Perfil executivo">DE</button></div>
+  </header>
+
+  <main id="inicio">
+    <section class="intro">
+      <div><p class="eyebrow">PAINEL EXECUTIVO</p><h1>Como está a operação?</h1><p class="muted">Indicadores para uma leitura rápida e perguntas em linguagem natural.</p></div>
+      <label class="period-control">Período <select id="period"><option value="week">Esta semana</option><option value="month">Este mês</option><option value="quarter">Últimos 90 dias</option></select></label>
+    </section>
+
+    <section class="metrics" aria-label="Indicadores operacionais">
+      <article class="metric"><div class="metric-head"><span>Demandas recebidas</span><span class="metric-icon">↗</span></div><strong id="total-demands">—</strong><small id="demands-caption">no período selecionado</small></article>
+      <article class="metric"><div class="metric-head"><span>Em aberto</span><span class="metric-icon amber">◷</span></div><strong id="open-demands">—</strong><small>aguardando conclusão</small></article>
+      <article class="metric"><div class="metric-head"><span>SLA no prazo</span><span class="metric-icon green">✓</span></div><strong id="sla-rate">—</strong><small>dos casos elegíveis</small></article>
+      <article class="metric"><div class="metric-head"><span>NPS</span><span class="metric-icon">♡</span></div><strong id="nps-score">85</strong><small id="nps-caption">pesquisa fictícia · 100 respostas</small></article>
+    </section>
+
+    <section class="assistant-card" aria-labelledby="assistant-title">
+      <div class="assistant-heading"><div class="spark">✳</div><div><p class="eyebrow">ASSISTENTE OPERACIONAL</p><h2 id="assistant-title">Pergunte à operação</h2><p class="muted">Explore volume, SLA, NPS e chamados por analista nos dados demonstrativos.</p></div></div>
+      <form id="question-form"><label class="sr-only" for="question">Sua pergunta</label><input id="question" autocomplete="off" placeholder="Ex.: Quais clientes tiveram mais demandas?" required><button type="submit">Perguntar <span aria-hidden="true">→</span></button></form>
+      <div class="suggestions" aria-label="Perguntas sugeridas"><button data-question="Quais clientes tiveram mais demandas?">Clientes com mais demandas</button><button data-question="Como está o SLA?">SLA no período</button><button data-question="Qual é o NPS geral da pesquisa?">NPS</button><button data-question="Quantos chamados cada analista atendeu?">Chamados por analista</button></div>
+      <article id="answer" class="answer hidden" aria-live="polite"><div class="answer-label"><span>RESPOSTA</span><span id="answer-status">DADOS SIMULADOS</span></div><div id="answer-content"></div><details><summary>Como foi calculado?</summary><p id="answer-method"></p></details><small id="answer-source" class="source-note"></small></article>
+      <p class="model-note"><span class="status-dot"></span> <span id="runtime-status">Protótipo local · respostas demonstrativas</span></p>
+    </section>
+
+    <section class="lower-grid">
+      <article class="panel"><div class="panel-title"><div><p class="eyebrow">VOLUME</p><h2>Demanda por cliente e analista</h2></div><span class="panel-period" id="list-period">Esta semana</span></div><h3>Por cliente</h3><div id="client-list" class="client-list"></div><h3 class="subheading">Chamados atendidos por analista</h3><div id="analyst-list" class="client-list"></div></article>
+      <aside class="privacy-card"><div class="lock">◇</div><h2>Dados protegidos no protótipo</h2><p>Esta demonstração usa apenas clientes e registros fictícios.</p><span>AMBIENTE INDEPENDENTE</span></aside>
+    </section>
+    <footer>O painel apresenta volume, SLA e NPS simulados, além de chamados fictícios atribuídos a analistas de demonstração.</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

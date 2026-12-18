@@ -1,0 +1,102 @@
+[
+  {
+    "pergunta": "Quais clientes tiveram mais demandas esta semana?",
+    "esperado": "No recorte demonstrativo de 1 a 7/12/2026: Cliente Aurora 6, Cliente Horizonte 4, Cliente Atlântico 3 e Cliente Ipê 3; Atlântico e Ipê estão empatados.",
+    "id": 1
+  },
+  {
+    "pergunta": "Quantas demandas foram recebidas esta semana?",
+    "esperado": "16 demandas fictícias no recorte demonstrativo de 1 a 7/12/2026.",
+    "id": 2
+  },
+  {
+    "pergunta": "Quantos chamados estão em aberto?",
+    "esperado": "7 demandas em aberto entre as 16 do recorte selecionado.",
+    "id": 3
+  },
+  {
+    "pergunta": "Qual é o SLA do período?",
+    "esperado": "89%: 8 das 9 demandas concluídas elegíveis ficaram no prazo. As 7 abertas não entram no cálculo.",
+    "id": 4
+  },
+  {
+    "pergunta": "Quem teve mais demanda?",
+    "esperado": "Cliente Aurora, com 6 demandas no recorte selecionado.",
+    "id": 5
+  },
+  {
+    "pergunta": "Mostre os três clientes com mais solicitações.",
+    "esperado": "Aurora 6 e Horizonte 4; o terceiro lugar é um empate entre Atlântico e Ipê, com 3 demandas cada. Citar o empate, mesmo que a exibição seja limitada a três posições.",
+    "id": 6
+  },
+  {
+    "pergunta": "Qual cliente teve menos demandas?",
+    "esperado": "Cliente Atlântico e Cliente Ipê, empatados com 3 demandas cada.",
+    "id": 7
+  },
+  {
+    "pergunta": "Quantas demandas do Cliente Aurora?",
+    "esperado": "6 demandas do Cliente Aurora no recorte selecionado.",
+    "id": 8
+  },
+  {
+    "pergunta": "Quantas demandas o Cliente Horizonte tem em aberto?",
+    "esperado": "2 demandas em aberto do Cliente Horizonte no recorte selecionado.",
+    "id": 9
+  },
+  {
+    "pergunta": "Compare Aurora e Horizonte.",
+    "esperado": "Cliente Aurora: 6 demandas; Cliente Horizonte: 4. Aurora tem 2 demandas a mais.",
+    "id": 10
+  },
+  {
+    "pergunta": "Qual a participação do Cliente Aurora no volume?",
+    "esperado": "6 de 16 demandas, ou 37,5% do volume (aproximadamente 38%).",
+    "id": 11
+  },
+  {
+    "pergunta": "O volume está concentrado em poucos clientes?",
+    "esperado": "Os dois clientes de maior volume somam 10 de 16 demandas (62,5%). A base não define um limiar para classificar essa participação como concentração alta.",
+    "id": 12
+  },
+  {
+    "pergunta": "Quantas demandas foram concluídas?",
+    "esperado": "9 demandas concluídas no recorte selecionado.",
+    "id": 13
+  },
+  {
+    "pergunta": "Quantas concluídas ficaram dentro do SLA?",
+    "esperado": "8 das 9 demandas concluídas ficaram dentro do SLA.",
+    "id": 14
+  },
+  {
+    "pergunta": "Quantas concluídas ficaram fora do SLA?",
+    "esperado": "1 das 9 demandas concluídas ficou fora do SLA.",
+    "id": 15
+  },
+  {
+    "pergunta": "Qual o SLA do Cliente Atlântico?",
+    "esperado": "100%: as 2 demandas concluídas do Cliente Atlântico ficaram no prazo; a demanda aberta não entra no cálculo.",
+    "id": 16
+  },
+  {
+    "pergunta": "Como foi calculado o SLA?",
+    "esperado": "Demandas concluídas no prazo divididas pelas demandas concluídas elegíveis: 8/9 = 88,9%, arredondado para 89%. As 7 demandas abertas são excluídas.",
+    "id": 17
+  },
+  {
+    "pergunta": "Qual é o NPS no período?",
+    "esperado": "O NPS da pesquisa fictícia é 85: 86 promotores menos 1 detrator em 100 avaliações (13 neutras). As avaliações não têm data, portanto não é possível atribuir esse NPS especificamente ao período selecionado.",
+    "id": 18
+  },
+  {
+    "pergunta": "Quantos chamados cada analista atendeu?",
+    "esperado": "Ana Lima, Bruno Costa, Camila Souza e Diego Martins têm 4 demandas fictícias atribuídas cada. A base registra atribuição; não comprova quem efetivamente atendeu.",
+    "id": 19
+  },
+  {
+    "pergunta": "Qual analista teve o maior volume?",
+    "esperado": "Empate: Ana Lima, Bruno Costa, Camila Souza e Diego Martins têm 4 demandas atribuídas cada no recorte selecionado.",
+    "id": 20
+  }
+]
